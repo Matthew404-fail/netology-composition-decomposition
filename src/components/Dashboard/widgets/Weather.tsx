@@ -4,6 +4,9 @@ export type WeatherProps = {
   afternoonTemperature: string;
 };
 
+/**
+ * Отображение погоды
+ */
 const Weather = ({
   currentTemperature,
   afternoonTemperature,

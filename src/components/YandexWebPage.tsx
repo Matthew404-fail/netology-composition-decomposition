@@ -3,6 +3,9 @@ import Advertsement from './Advertisement/Advertisement';
 import NewsBlock from './NewsBlock/NewsBlock';
 import SearchBlock from './SearchBlock/SearchBlock';
 
+/**
+ * Отображение главной страницы
+ */
 const YandexWebPage = () => {
   return (
     <div className="main-page-wrapper">
